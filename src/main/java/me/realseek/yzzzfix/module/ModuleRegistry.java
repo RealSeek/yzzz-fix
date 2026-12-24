@@ -150,7 +150,6 @@ public final class ModuleRegistry {
                     ),
                     ModuleRuntimeHooks.NOOP
             ),
-            module("refinedstorage", "Refined Storage JEI Fix", "refinedstorage_fix", List.of("refinedstorage")),
             module(
                     "modernui",
                     "Modern UI Client Fix",

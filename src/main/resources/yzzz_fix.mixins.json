@@ -84,8 +84,6 @@
     "mowzies_blowgun.ItemBlowgunMixin",
     "mutant_monsters.HurtByNearestTargetGoalMixin",
     "null_blockstate.LevelMixin",
-    "refinedstorage.CraftingGridBehaviorMixin",
-    "refinedstorage.IngredientTrackerMixin",
     "majruszsdifficulty.TreasureBagServerMixin",
     "reliquary.FertileLilyPadBlockMixin",
     "reliquary.ModernFertileLilyPadBlockMixin",
